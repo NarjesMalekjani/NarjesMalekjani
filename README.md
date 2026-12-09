@@ -1,11 +1,10 @@
 # Dr. Narjes Malekjani
 
-**Postdoctoral Researcher · Alexander von Humboldt Fondation Alumna · Food & Process Engineering · Scientific Machine Learning**
+**Postdoctoral Researcher · Alexander von Humboldt Foundation Alumna · Food & Process Engineering · Scientific Machine Learning**
 
 I develop physics-informed machine-learning methods for heat and mass transfer in food and process engineering, with a focus on drying, evaporation and moving-boundary problems. My work combines mechanistic modelling, numerical methods and neural networks to build models that are accurate, interpretable and grounded in physics.
 
-[Google Scholar](<link>) · [ORCID](<link>) · [LinkedIn](<link>) · ✉️ <email>
-
+[Google Scholar](https://scholar.google.com/citations?user=uGBe5OUAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-0298-6323) · [LinkedIn](https://www.linkedin.com/in/narjes-malekjani-0a3ba191/)
 ## Featured projects
 
 | Project | Description |
@@ -16,9 +15,9 @@ I develop physics-informed machine-learning methods for heat and mass transfer i
 
 - **Malekjani, N.**, Bück, A., Tsotsas, E. & Kharaghani, A. (2026). PINN for stiff moving-boundary PDE to predict the locking point in superheated steam drying. *Scientific Reports*, 16, 19548. [DOI](https://doi.org/10.1038/s41598-026-59320-1)
 - **Malekjani, N.**, <co-authors> (2026). SDD-PINN: Physics-informed neural network for single droplet drying. *Digital Chemical Engineering*, 19, 100306. [DOI](<link>)
+- 
 
-
-Full list on [Google Scholar](<link>).
+Full list on [Google Scholar](https://scholar.google.com/citations?user=uGBe5OUAAAAJ&hl=en).
 
 ## Experience
 
