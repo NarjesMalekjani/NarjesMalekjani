@@ -1,6 +1,6 @@
 # Dr. Narjes Malekjani
 
-**Postdoctoral Researcher · Humboldt Alumna · Food & Process Engineering · Scientific Machine Learning**
+**Postdoctoral Researcher · Alexander von Humboldt Fondation Alumna · Food & Process Engineering · Scientific Machine Learning**
 
 I develop physics-informed machine-learning methods for heat and mass transfer in food and process engineering, with a focus on drying, evaporation and moving-boundary problems. My work combines mechanistic modelling, numerical methods and neural networks to build models that are accurate, interpretable and grounded in physics.
 
