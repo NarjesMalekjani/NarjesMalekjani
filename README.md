@@ -36,7 +36,7 @@ Physics-informed neural networks · Hybrid mechanistic and data-driven modelling
 - **Machine learning:** PyTorch, TensorFlow, physics-informed and data-driven neural networks, model training and validation
 - **Numerical methods:** finite-difference and finite-volume schemes, Crank–Nicolson, COMSOL Multiphysics
 - **Data and modelling:** Python, MATLAB, parameter estimation, model validation, design of experiments, response surface methodology
-- **Teaching:** university courses in food and process engineering; hands-on PINN workshops
+- **Teaching:** university courses in food and process engineering
 
 ## Collaboration
 
