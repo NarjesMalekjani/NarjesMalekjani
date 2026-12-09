@@ -11,13 +11,7 @@ I develop physics-informed machine-learning methods for heat and mass transfer i
 |---|---|
 | [**Scaled LT-PINN**](https://github.com/NarjesMalekjani/Scaled-LT-PINN) | Physics-informed neural network for a stiff moving-boundary PDE: locking-point prediction in superheated steam droplet drying. Includes an ablation study (baseline PINN, LT-PINN, Scaled LT-PINN) and a verified Crank–Nicolson benchmark. Runs in Google Colab. |
 
-## Selected publications
 
-- **Malekjani, N.**, Bück, A., Tsotsas, E. & Kharaghani, A. (2026). PINN for stiff moving-boundary PDE to predict the locking point in superheated steam drying. *Scientific Reports*, 16, 19548. [DOI](https://doi.org/10.1038/s41598-026-59320-1)
-- **Malekjani, N.**, <co-authors> (2026). SDD-PINN: Physics-informed neural network for single droplet drying. *Digital Chemical Engineering*, 19, 100306. [DOI](<link>)
-- 
-
-Full list on [Google Scholar](https://scholar.google.com/citations?user=uGBe5OUAAAAJ&hl=en).
 
 ## Experience
 
