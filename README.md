@@ -13,7 +13,6 @@ My research combines mechanistic modelling, experimental data, and machine learn
 - Hybrid physics-based and data-driven modelling
 - Drying and powder processing
 - Heat and mass transfer
-- Population balance modelling
 - Process modelling and optimization
 
 ## Technical Skills
