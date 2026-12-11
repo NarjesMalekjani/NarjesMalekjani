@@ -5,13 +5,6 @@
 I develop physics-informed machine-learning methods for heat and mass transfer in food and process engineering, with a focus on drying, evaporation and moving-boundary problems. My work combines mechanistic modelling, numerical methods and neural networks to build models that are accurate, interpretable and grounded in physics.
 
 [Google Scholar](https://scholar.google.com/citations?user=uGBe5OUAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-0298-6323) · [LinkedIn](https://www.linkedin.com/in/narjes-malekjani-0a3ba191/)
-## Featured projects
-
-| Project | Description |
-|---|---|
-| [**Scaled LT-PINN**](https://github.com/NarjesMalekjani/Scaled-LT-PINN) | Physics-informed neural network for a stiff moving-boundary PDE: locking-point prediction in superheated steam droplet drying. Includes an ablation study (baseline PINN, LT-PINN, Scaled LT-PINN) and a verified Crank–Nicolson benchmark. Runs in Google Colab. |
-
-
 
 ## Experience
 
